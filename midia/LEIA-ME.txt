@@ -1,0 +1,22 @@
+ÁUDIOS E VÍDEOS DA LÍNGUA OTXUKAYANA (app Komatí)
+=================================================
+
+Coloque aqui as gravações de pronúncia:
+
+  audios/   →  .mp3, .m4a, .aac, .ogg, .opus ou .wav
+  videos/   →  .mp4, .webm ou .m4v
+
+Dê ao arquivo o nome da palavra em PORTUGUÊS ou em OTXUKAYANA:
+
+  audios/casa.mp3        (ou audios/xekh.mp3)   →  cartão "Casa → xekh"
+  audios/sol.mp3                                →  cartão "Sol → agh"
+  audios/boa-noite.mp3                          →  expressão "Boa noite. = tataremeh"
+  videos/tore.mp4                               →  aparece nos cartões ligados ao toré
+
+Acentos, maiúsculas e espaços não importam: "Pé.mp3" e "pe.mp3" são iguais.
+
+Depois de adicionar arquivos, rode:  npm run build
+(o índice de mídia é refeito automaticamente) e o botão "Ouvir tradução"
+passa a tocar a sua gravação.
+
+Dica: grave em lugar silencioso, 1 palavra por arquivo, e exporte em .mp3 ou .m4a.
